@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vaishnavi Ravichandran · Front-End & GIS Web Developer</title>
+  <meta name="description" content="Portfolio of Vaishnavi Ravichandran: React, TypeScript, and ArcGIS web mapping applications, ArcGIS Pro .NET add-ins, and AI-powered tools.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Vaishnavi Ravichandran</h1>
+      <p class="role">Front-End &amp; GIS Web Developer · React · TypeScript · ArcGIS</p>
+      <p class="intro">
+        I build interactive web maps, data-rich dashboards, and GIS tools that make complex data easy to use.
+        7+ years at Blue Raster (2019–2026) building apps for government, nonprofit, and private clients.
+        Esri certified in the ArcGIS API for JavaScript, with a bachelor’s and master’s in GIS. Based in Houston, TX.
+      </p>
+      <div class="contact">
+        <a class="btn primary" href="Vaishnavi-Ravichandran-Resume.pdf" download>Download resume</a>
+        <a class="btn" href="mailto:ravichandran.vaishu@gmail.com">ravichandran.vaishu@gmail.com</a>
+        <a class="btn" href="tel:+13467165101">(346) 716-5101</a>
+        <a class="btn" href="https://www.linkedin.com/in/vaishnaviravichandran" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/vaishnavipy" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="wrap jump">
+    <a href="#gis">Web GIS</a><a href="#desktop">Desktop GIS (.NET)</a><a href="#apps">Web &amp; Mobile Apps</a><a href="#ai">AI Projects</a><a href="#skills">Skills</a>
+  </nav>
+
+  <main class="wrap">
+    <section id="gis">
+      <h2>Web GIS &amp; Interactive Maps</h2>
+      <div class="grid">
+
+        <article class="card">
+          <h3>Earth Genome – Land Repurposing Map Viewer</h3>
+          <p class="meta">2025 · Environmental nonprofit · I built the whole app</p>
+          <p>A parcel-based planning map that helps California groundwater agencies decide where to repurpose farmland for groundwater recharge, flood relief, and wildlife habitat.</p>
+          <ul>
+            <li>Built the entire app with the ArcGIS Maps SDK for JavaScript, React, and TypeScript, working directly from client feedback</li>
+            <li>Consumed Earth Genome’s ArcGIS REST services: groundwater depth, recharge suitability, habitat connectivity, and more</li>
+            <li>Parcel search: enter one or many parcel numbers (APNs) to query, zoom to, and highlight parcels</li>
+            <li>Config-driven layer panel, filters, and notifications; Vitest and Cypress tests</li>
+          </ul>
+          <p class="tags">ArcGIS Maps SDK for JavaScript · React · TypeScript · Redux Toolkit · Mantine · Vite</p>
+          <a class="link" href="https://grat.earthgenome.org/turlock-mlrp/" target="_blank" rel="noopener">View live app →</a>
+        </article>
+
+        <article class="card">
+          <h3>DC Office of Zoning – Zoning Map (2D/3D)</h3>
+          <p class="meta">Washington, DC’s official zoning map</p>
+          <p>Anyone can click a property to see its zoning, in 2D or 3D.</p>
+          <ul>
+            <li>Interactive 3D planning tools: upload a proposed building (.glb), sketch its massing, and see the shadows it casts</li>
+            <li>Turned Figma designs into accessible React components (tooltips, color picker, modals)</li>
+            <li>Kept hover highlighting smooth across thousands of parcels by throttling and debouncing map queries</li>
+          </ul>
+          <p class="tags">ArcGIS Maps SDK for JavaScript · SceneView · Sketch · React · TypeScript</p>
+          <a class="link" href="https://maps.dcoz.dc.gov/zr16/" target="_blank" rel="noopener">View live app →</a>
+        </article>
+
+        <article class="card">
+          <h3>NCES – School Finder Map</h3>
+          <p class="meta">U.S. Department of Education</p>
+          <p>The public map for finding schools and school districts across the U.S.</p>
+          <ul>
+            <li>Filters that set definition expressions on NCES map services, with queries feeding the school list and pop-ups</li>
+            <li>Debounced map searches (500 ms) so the app searches only after the user stops moving the map</li>
+          </ul>
+          <p class="tags">ArcGIS JavaScript API · React · TypeScript · Redux</p>
+          <a class="link" href="https://nces.ed.gov/ccd/schoolmap" target="_blank" rel="noopener">View live app →</a>
+        </article>
+
+        <article class="card">
+          <h3>SEMCOG – Street Design Tool</h3>
+          <p class="meta">Southeast Michigan Council of Governments</p>
+          <p>Planners design a street (lanes, bike paths, sidewalks), score how well it serves each type of traveler, and save it.</p>
+          <ul>
+            <li>Loaded SEMCOG’s ArcGIS web map and road layers, with street search using a custom search source</li>
+            <li>Scoring logic that rates a street for pedestrians, bikes, transit, freight, and cars</li>
+            <li>Designed the guided multi-step workflow with validated forms and drag-and-drop editing; set up the PostGIS database</li>
+          </ul>
+          <p class="tags">ArcGIS JavaScript API · React · TypeScript · Node.js · PostGIS · Docker</p>
+          <a class="link" href="https://multimodal.semcog.org/" target="_blank" rel="noopener">View live app →</a>
+        </article>
+
+        <article class="card">
+          <h3>Fehr &amp; Peers – Driving Impact Calculator (SD MET)</h3>
+          <p class="meta">City of San Diego · Main developer</p>
+          <p>Estimates how much driving a new building project will create, and ends with a downloadable PDF report.</p>
+          <ul>
+            <li>Built the parcel map with the ArcGIS JavaScript API and map legend</li>
+            <li>Guided calculator inputs with tooltips and validation, formatted results tables, and the PDF report</li>
+          </ul>
+          <p class="tags">ArcGIS JavaScript API · React · Redux · React-PDF</p>
+          <a class="link" href="https://webmaps.sandiego.gov/MET/" target="_blank" rel="noopener">View live app →</a>
+        </article>
+
+        <article class="card">
+          <h3>Ohio Department of Natural Resources – Ohio Trails Explorer</h3>
+          <p class="meta">2022–2024</p>
+          <p>A public trail finder where people search Ohio’s trails by length, difficulty, and activity.</p>
+          <ul>
+            <li>Built the trail search, length slider, and result list with ArcGIS and React</li>
+            <li>Saved users’ choices between visits and set up deployments to AWS S3 with GitHub Actions</li>
+          </ul>
+          <p class="tags">ArcGIS JavaScript API · React · Material UI · AWS S3 · GitHub Actions</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="desktop">
+      <h2>Desktop GIS (ArcGIS Pro .NET SDK)</h2>
+      <div class="grid">
+        <article class="card wide">
+          <h3>Chester County, PA – Road Centerline &amp; Address Editing Tools</h3>
+          <p class="meta">Main developer · C# / .NET · internal county tool</p>
+          <p>Desktop tools inside ArcGIS Pro that county GIS staff use to maintain road centerline data and keep it accurate.</p>
+          <ul>
+            <li>ArcGIS Pro .NET SDK add-in (C#, MVVM, WPF/XAML) with its own ribbon, action menu, and dock panes</li>
+            <li>Add, Split, Merge, and Delete centerline tools that keep connected road nodes, address ranges, dual-lane, and alias data in sync, with clear messages when an edit can’t be done</li>
+            <li>Attribute Editor dock pane; edits run as ArcGIS Pro edit operations on the county’s enterprise geodatabase</li>
+            <li>A second add-in for site address points that updates attributes through the Inspector</li>
+          </ul>
+          <p class="tags">ArcGIS Pro SDK · C# · .NET · WPF/XAML · Enterprise geodatabase</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="apps">
+      <h2>Web, API &amp; Mobile Apps</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>ARRS Silks – AI Product Listing Pipeline</h3>
+          <p class="meta">Freelance · 2025–2026 · Designed by me, built with Claude Code</p>
+          <p>Turns product photos into draft Shopify listings: AI writes the details, staff review and approve, and products are created in Shopify.</p>
+          <ul>
+            <li>Cut listing time for 100 products from a full day to about 30 minutes</li>
+            <li>Long-running background jobs with status tracking, partial results, failure recovery, and a real-time progress dashboard</li>
+            <li>Human-in-the-loop review so staff approve every AI-written listing</li>
+          </ul>
+          <p class="tags">Claude API · Python · FastAPI · React · TypeScript · Tailwind · Shopify API</p>
+          <a class="link" href="https://arrs-product-publisher.onrender.com/" target="_blank" rel="noopener">View live app →</a>
+        </article>
+
+        <article class="card">
+          <h3>ASCE Hazard Tool – REST API</h3>
+          <p class="meta">I wrote most of the API</p>
+          <p>The paid API that gives engineers wind, snow, and earthquake loads for any U.S. location.</p>
+          <ul>
+            <li>Secure, versioned REST API with JWT auth, rate limiting, and input sanitization, documented in OpenAPI/Swagger</li>
+            <li>Calls several external services in parallel and returns clean JSON, with request logging</li>
+          </ul>
+          <p class="tags">Node.js · Express · REST · OpenAPI/Swagger · AWS App Runner</p>
+          <a class="link" href="https://ascehazardtool.org/" target="_blank" rel="noopener">View live site →</a>
+        </article>
+
+        <article class="card">
+          <h3>DC Central Kitchen – Healthy Food Finder App</h3>
+          <p class="meta">React Native · Main developer since 2022</p>
+          <p>A mobile app that helps DC residents find healthy food at corner stores near them.</p>
+          <ul>
+            <li>Built the store map and Firebase phone sign-in</li>
+            <li>Upgraded the app across Expo SDK versions (50 → 53) and shipped iOS, Android, and web releases</li>
+          </ul>
+          <p class="tags">React Native · Expo · Firebase · react-native-maps</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ai">
+      <h2>AI Projects (Self-Directed, 2026)</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>AI Chat App</h3>
+          <p class="meta">React + LangGraph</p>
+          <ul>
+            <li>ChatGPT-style chat UI where AI answers stream in word by word, with Markdown messages, a typing indicator, and error states</li>
+            <li>Conversations saved as threads linked in the URL</li>
+          </ul>
+          <p class="tags">React 19 · TypeScript · Vite · LangGraph · OpenAI API</p>
+        </article>
+        <article class="card">
+          <h3>Smart To-Do App with an AI Assistant</h3>
+          <p class="meta">React + LangChain / LangGraph</p>
+          <ul>
+            <li>Panels that make AI output understandable: task recommendations with a reason and next step, plus Q&amp;A answers</li>
+            <li>Tool-calling agent with call limits and prompt-injection guards, agentic RAG, and tests</li>
+          </ul>
+          <p class="tags">React · TypeScript · MUI · Redux Toolkit · Express · LangChain · LangGraph</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h4>Front-End</h4><p>React, TypeScript, JavaScript, Next.js, Redux Toolkit, RTK Query, HTML5, CSS3, Material UI, Mantine, Tailwind CSS, Storybook, Figma</p></div>
+        <div><h4>GIS</h4><p>ArcGIS Maps SDK for JavaScript, ArcGIS Pro .NET SDK, ArcGIS Online/Enterprise, map and feature services, PostGIS</p></div>
+        <div><h4>Back-End &amp; Data</h4><p>Node.js, Express, REST, GraphQL, FastAPI, C#/.NET, PostgreSQL, Prisma</p></div>
+        <div><h4>Cloud &amp; Testing</h4><p>AWS (Lambda, S3, App Runner), Docker, GitHub Actions, Jest, Vitest, Cypress</p></div>
+        <div><h4>AI</h4><p>Claude API, LangChain, LangGraph, RAG, Claude Code, GitHub Copilot</p></div>
+        <div><h4>Education &amp; Certification</h4><p>M.Eng., Geographic Information Systems – University of Texas at Dallas<br>Bachelor’s Degree, GIS – Anna University<br>Esri Certified: ArcGIS API for JavaScript Specialty (2022)</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Vaishnavi Ravichandran · Houston, TX · <a href="mailto:ravichandran.vaishu@gmail.com">ravichandran.vaishu@gmail.com</a></p>
+  </footer>
+</body>
+</html>
