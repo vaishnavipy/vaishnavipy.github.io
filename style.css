@@ -57,3 +57,13 @@ h2 { font-size: 1.45rem; border-bottom: 2px solid var(--line); padding-bottom: 8
 .skills p { margin: 0; color: var(--muted); }
 
 footer { padding: 32px 24px 48px; color: var(--muted); font-size: .9rem; }
+
+.live-btn {
+  align-self: flex-start; display: inline-block; margin: 0 0 12px; padding: 8px 14px; border-radius: 8px;
+  background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; font-size: .92rem;
+}
+.live-btn:hover { background: #163a75; }
+.shot {
+  width: 100%; border-radius: 8px; border: 1px solid var(--line); margin: 0 0 12px;
+  aspect-ratio: 16 / 9; object-fit: cover; object-position: top;
+}
