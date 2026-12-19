@@ -107,6 +107,21 @@
         </article>
 
         <article class="card">
+          <h3>USAID DHS Program – Spatial Data Repository</h3>
+          <p class="meta">2021–2022 · USAID Demographic and Health Surveys Program</p>
+          <a class="live-btn" href="https://spatialdata.dhsprogram.com/home/" target="_blank" rel="noopener">View live site ↗</a>
+          <img class="shot" src="images/dhs-sdr.jpg" alt="Screenshot of USAID DHS Program – Spatial Data Repository" loading="lazy" onerror="this.remove()">
+          <p>A public site where researchers download health and population map data for countries around the world.</p>
+          <ul>
+            <li>Built an AWS Lambda pipeline (Node.js) that runs when new data is uploaded to S3. It catalogs the data and creates download zips for each package, survey, and indicator</li>
+            <li>Pulled indicator details from the DHS Program API to write a methodology file for each package and the JSON files the site reads</li>
+            <li>Built the Modeled Surfaces page with survey and indicator filters, bulk downloads, and CSV export</li>
+            <li>Wrote a second Lambda that renames indicators across the S3 data and rebuilds the download zips</li>
+          </ul>
+          <p class="tags">AWS Lambda · S3 · Node.js · REST API · React · TypeScript · Redux Toolkit</p>
+        </article>
+
+        <article class="card">
           <h3>Ohio Department of Natural Resources – Ohio Trails Explorer</h3>
           <p class="meta">2022–2024</p>
           <img class="shot" src="images/ohio-trails.jpg" alt="Screenshot of Ohio Department of Natural Resources – Ohio Trails Explorer" loading="lazy" onerror="this.remove()">
