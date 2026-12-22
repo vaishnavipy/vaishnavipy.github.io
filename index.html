@@ -139,18 +139,60 @@
     <section id="desktop">
       <h2>Desktop GIS (ArcGIS Pro .NET SDK)</h2>
       <div class="grid">
-        <article class="card wide">
-          <h3>Chester County, PA – Road Centerline &amp; Address Editing Tools</h3>
-          <p class="meta">Main developer · C# / .NET · internal county tool</p>
-          <img class="shot" src="images/chester-county.jpg" alt="Screenshot of Chester County, PA – Road Centerline &amp; Address Editing Tools" loading="lazy" onerror="this.remove()">
-          <p>Desktop tools inside ArcGIS Pro that county GIS staff use to maintain road centerline data and keep it accurate.</p>
+        <article class="card">
+          <h3>Chester County, PA – Road Centerline Editing Tools</h3>
+          <p class="meta">2023–2026 · Main developer · ArcGIS Pro add-in</p>
+          <a class="live-btn" href="https://blueraster.com/stories/state-and-local-government-gis-projects-fall-roundup/" target="_blank" rel="noopener">Read the Blue Raster story ↗</a>
+          <img class="shot" src="images/chester-county.jpg" alt="Screenshot of Chester County, PA – Road Centerline Editing Tools" loading="lazy" onerror="this.remove()">
+          <p>A “Road Edit Tools” tab in ArcGIS Pro that county GIS staff use to keep the road centerline data accurate.</p>
           <ul>
-            <li>ArcGIS Pro .NET SDK add-in (C#, MVVM, WPF/XAML) with its own ribbon, action menu, and dock panes</li>
-            <li>Add, Split, Merge, and Delete centerline tools that keep connected road nodes, address ranges, dual-lane, and alias data in sync, with clear messages when an edit can’t be done</li>
-            <li>Attribute Editor dock pane; edits run as ArcGIS Pro edit operations on the county’s enterprise geodatabase</li>
-            <li>A second add-in for site address points that updates attributes through the Inspector</li>
+            <li>Add, Split, Merge, Delete, Re-align, and Flip centerline tools, with checks that keep geometry clean</li>
+            <li>Keeps connected road nodes, address ranges, dual-lane, and alias records in sync on every edit, with clear messages when an edit can’t be done</li>
+            <li>Attribute Editor dock pane; every change runs as one ArcGIS Pro edit operation on the county’s enterprise geodatabase</li>
           </ul>
-          <p class="tags">ArcGIS Pro SDK · C# · .NET · WPF/XAML · Enterprise geodatabase</p>
+          <p class="tags">ArcGIS Pro SDK · C# · .NET · MVVM · WPF/XAML · Enterprise geodatabase</p>
+        </article>
+
+        <article class="card">
+          <h3>Chester County, PA – Sequential Lot &amp; UPI Numbering</h3>
+          <p class="meta">2025 · I built the whole add-in · ArcGIS Pro add-in</p>
+          <a class="live-btn" href="https://blueraster.com/stories/state-and-local-government-gis-projects-fall-roundup/" target="_blank" rel="noopener">Read the Blue Raster story ↗</a>
+          <img class="shot" src="images/chester-sequential.jpg" alt="Screenshot of Chester County, PA – Sequential Lot &amp; UPI Numbering" loading="lazy" onerror="this.remove()">
+          <p>Parcel editors draw a line across a new subdivision, and every lot it crosses is numbered in order.</p>
+          <ul>
+            <li>Sketch tool sorts the parcels by where the line crosses them, so numbers follow the direction the editor draws</li>
+            <li>Dock pane for starting lot, increment, format pattern, and starting UPI (parcel ID), including decimal values</li>
+            <li>Writes lot numbers and UPIs and adds the matching annotation, all in one edit that can be undone</li>
+          </ul>
+          <p class="tags">ArcGIS Pro SDK · C# · .NET · Parcel Fabric · Annotation · WPF/XAML</p>
+        </article>
+
+        <article class="card">
+          <h3>Chester County, PA – Site Address Points Tool</h3>
+          <p class="meta">2024–2025 · Co-developer · ArcGIS Pro add-in</p>
+          <a class="live-btn" href="https://blueraster.com/stories/state-and-local-government-gis-projects-fall-roundup/" target="_blank" rel="noopener">Read the Blue Raster story ↗</a>
+          <img class="shot" src="images/chester-sap.jpg" alt="Screenshot of Chester County, PA – Site Address Points Tool" loading="lazy" onerror="this.remove()">
+          <p>Assigns a road to address points in one click instead of typing road names by hand.</p>
+          <ul>
+            <li>Editor selects one road centerline and any number of address points, then reviews the changes before confirming</li>
+            <li>Copies the road ID, direction prefix, name, and type onto every selected point in one edit</li>
+            <li>Checks the selection first and explains what to fix if it’s wrong</li>
+          </ul>
+          <p class="tags">ArcGIS Pro SDK · C# · .NET · MVVM · WPF/XAML</p>
+        </article>
+
+        <article class="card">
+          <h3>Moore County, NC – Tax Mapper Tools</h3>
+          <p class="meta">2025 · ArcGIS Pro add-in (ArcMap migration)</p>
+          <a class="live-btn" href="https://blueraster.com/stories/moore-county-parcel-tools/" target="_blank" rel="noopener">Read the Blue Raster story ↗</a>
+          <img class="shot" src="images/moore-county.jpg" alt="Screenshot of Moore County, NC – Tax Mapper Tools" loading="lazy" onerror="this.remove()">
+          <p>Rebuilt the county’s ArcMap tax mapping tools as an ArcGIS Pro add-in after ArcMap was retired.</p>
+          <ul>
+            <li>PIN tool generates a parcel’s ID from its location and fills in township, neighborhood, zoning, city, and fire district using spatial queries</li>
+            <li>Parcel Dimensions and Sum Dimensions tools add length labels to parcel lines, using deed or measured values</li>
+            <li>Targets .NET 6 so it runs on every ArcGIS Pro 3.x version the county uses</li>
+          </ul>
+          <p class="tags">ArcGIS Pro SDK · C# · .NET 6 · Spatial queries · Annotation</p>
         </article>
       </div>
     </section>
